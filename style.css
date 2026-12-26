@@ -27,7 +27,7 @@ input[type=text]{-webkit-user-select:text;user-select:text;background:#fff;color
 .top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0}
 .in.page{min-height:100%;padding-bottom:40px}.panel .lite{background:var(--cream);color:var(--ink)}
 .seg{display:flex;gap:4px;background:#ecd3ac;color:var(--ink);border-radius:28px;padding:5px}
-.seg button{flex:1 1 auto;min-height:46px;border-radius:24px;background:none;font-weight:800;font-size:16px;padding:4px 6px}.seg [aria-pressed=true]{background:var(--wall);color:var(--cream)}
+.seg button{flex:1 1 auto;min-height:46px;min-width:50px;border-radius:24px;background:none;font-weight:800;font-size:16px;padding:4px 6px}.seg [aria-pressed=true]{background:var(--wall);color:var(--cream)}
 .games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .games button{background:var(--deep);color:var(--cream);text-align:left;border-radius:22px;padding:16px 18px;display:flex;flex-direction:column;gap:4px;line-height:1.35}
 .games button:first-child,.games button:nth-child(2){background:var(--yellow);color:var(--ink)}.games .f{font-size:23px}
